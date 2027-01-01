@@ -39,14 +39,15 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
 .cote{left:0;top:0;bottom:0;width:112px;border-right:1px solid var(--line);display:flex;flex-direction:column;align-items:center;padding:14px 8px;overflow-y:auto}
 .cote .logo{flex:none;margin-bottom:auto;padding:4px}.cote .logo:hover{background:none}
 .cote .logo img{display:block;width:46px;height:52px;object-fit:contain}
-.cote ul{flex-direction:column;gap:3px;width:100%;margin-bottom:auto}
+.cote ul{flex:none;flex-direction:column;gap:3px;width:100%;margin-bottom:auto}
 .cote li a{min-height:56px}
-.cote .proj a{background-image:linear-gradient(var(--peach),var(--peach));background-size:3px 100%;background-repeat:no-repeat;border-radius:0 14px 14px 0}
-.cote .proj a[aria-current]{background-image:linear-gradient(var(--coral),var(--coral))}
-.cote .proj+.proj{margin-top:-3px}
+.cote .groupe ul{gap:0;width:auto;margin:2px 0 4px 4px;padding-left:4px;border-left:2px solid var(--peach)}
+.cote .groupe li a{min-height:28px;align-items:flex-start;padding:0 5px 0 6px;border-radius:8px;font-weight:400}
+.cote .groupe li a[aria-current]{font-weight:700}
+.cote .groupe:has(ul [aria-current])>a{color:var(--deep);font-weight:700}
 .pouce{display:none}
 @media(min-width:1001px){body{padding-left:112px}}
-@media(min-width:1001px) and (max-height:680px){.cote .logo img{width:34px;height:38px}.cote li a{min-height:44px}.cote li svg{width:19px;height:19px}}
+@media(min-width:1001px) and (max-height:680px){.cote .logo img{width:34px;height:38px}.cote li a{min-height:44px}.cote .groupe li a{min-height:25px}.cote li svg{width:19px;height:19px}}
 @media(max-width:1000px){
   .cote{display:none}
   .pouce{display:block;left:0;right:0;bottom:0;border-top:1px solid var(--line);padding:5px 6px calc(5px + env(safe-area-inset-bottom))}
@@ -60,10 +61,14 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
   <ul>
     <li><a href="#haut"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V20h-5.5v-5h-5v5H4z"/></svg><span>Accueil</span></a></li>
     <li><a href="#histoire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v11H11l-4 3.5V16H5zM8.5 9h7M8.5 12h5"/></svg><span>Histoire</span></a></li>
-    <li class=proj><a href="#livres" aria-label="Projet Que lire ensuite ?" title="Projet Que lire ensuite ?"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-2-1.6-4.700-2-8-2v13c3.300 0 6 .4 8 2 2-1.600 4.700-2 8-2V5c-3.300 0-6 .4-8 2zM12 7v13"/></svg><span>Livres</span></a></li>
-    <li class=proj><a href="#retail" aria-label="Projet Market Retail" title="Projet Market Retail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6.200a2 2 0 1 0 .01 0zM16 13.800a2 2 0 1 0 .01 0z"/></svg><span>Retail</span></a></li>
-    <li class=proj><a href="#toys" aria-label="Projet Toys &amp; Models" title="Projet Toys &amp; Models"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6.500 16v-5M12 16V5M17.500 16V9"/></svg><span>Toys</span></a></li>
-    <li class=proj><a href="#simulateur" aria-label="Projet Simulateur patrimonial" title="Projet Simulateur patrimonial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16M7.500 15l3.500-4 3 2.500L19 7"/></svg><span>Simulateur</span></a></li>
+    <li class="groupe"><a href="#projets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><span>Projets</span></a>
+      <ul aria-label="Les quatre projets">
+        <li><a href="#livres" title="Que lire ensuite ?">Livres</a></li>
+        <li><a href="#retail" title="Market Retail">Retail</a></li>
+        <li><a href="#toys" title="Toys &amp; Models">Toys</a></li>
+        <li><a href="#simulateur" title="Simulateur patrimonial">Simulateur</a></li>
+      </ul>
+    </li>
     <li><a href="#competences"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 4 8 4.500-8 4.500-8-4.500zM4 12.500l8 4.500 8-4.500M4 16.200l8 4.300 8-4.300"/></svg><span>Compétences</span></a></li>
     <li><a href="#parcours"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5h11l-2.500 3.500L17 12H6"/></svg><span>Parcours</span></a></li>
     <li><a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg><span>Contact</span></a></li>
@@ -408,7 +413,7 @@ footer{background:var(--ink);color:#b9aaa6;text-align:center;font-size:14px;padd
 })();
 // Le menu montre la section en cours de lecture
 (function(){
-  const menus=[...document.querySelectorAll('.menu ul')].map(u=>[...u.querySelectorAll('a')].map(a=>({a,s:document.querySelector(a.hash==='#livres'?'#projets':a.hash)})));
+  const menus=[...document.querySelectorAll('.menu>ul')].map(u=>[...u.querySelectorAll('a')].map(a=>({a,s:document.querySelector(a.hash)})));
   let prevu=false;
   function suivre(){
     prevu=false;
