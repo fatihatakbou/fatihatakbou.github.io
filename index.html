@@ -167,8 +167,10 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
 .tags li{background:#fff;color:var(--deep);font-size:14px;font-weight:700;padding:5px 12px;border-radius:999px}
 .clair .tags li{background:var(--rose)}
 .espace{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(28px,4vw,52px);align-items:start}
-.affiche{background:#F2F6FB;border-radius:24px;display:grid;place-items:center;padding:clamp(44px,6vw,84px) clamp(22px,3.5vw,44px)}
-.affiche img{width:100%;max-width:520px;height:auto}
+@media(min-width:901px){.compact{grid-template-rows:auto 1fr;row-gap:0}.compact .recit{grid-column:2;grid-row:1/3}}
+@media(max-width:900px){.compact .suite{margin-top:-28px}}
+.affiche{background:#F2F6FB;border-radius:24px;display:grid;place-items:center;padding:20px}
+.affiche img{width:210px;max-width:100%;height:auto}
 .resultats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
 .resultats div{background:#fff;border-radius:16px;padding:16px}.clair .resultats div{background:var(--rose)}
 .resultats strong{display:block;font-family:Raleway;font-size:28px;font-feature-settings:"lnum";color:var(--deep);line-height:1.1;margin-bottom:4px}
@@ -220,7 +222,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
     <p class="sous">Un moteur de recommandation de livres pour des médiathèques rurales.</p>
     <ul class="tags"><li>Python</li><li>pandas</li><li>SQL</li><li>API</li><li>scikit-learn</li><li>Streamlit</li><li>Git</li></ul>
   </header>
-  <div class="espace">
+  <div class="espace compact">
     <div class="vue">
       <div class="affiche"><img src="assets/logo_lire_en_creuse.webp" width="1135" height="341" alt="Logo Lire en Creuse, réseau Bruyère : carte de la Creuse et livre ouvert"></div>
       <div class="resultats">
@@ -235,6 +237,8 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
         <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.500a2 2 0 1 0 .01 0zM18 15.500a2 2 0 1 0 .01 0zM8 6.500h7a3 3 0 0 1 0 5.500H9a3 3 0 0 0 0 5.500h7"/></svg><h3>La démarche</h3><p>L'équipe a nettoyé le catalogue, l'a enrichi avec les API BnF et Google Books, puis a construit un moteur qui rapproche les livres selon leur contenu.</p></div>
         <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7.500 12.500 3 3 6-6.500M12 3a9 9 0 1 0 .01 0z"/></svg><h3>Le résultat</h3><p>Une application en ligne, pensée pour un public senior : le lecteur donne un livre qu'il a aimé, l'outil lui en propose cinq autres en français.</p></div>
       </div>
+    </div>
+    <div class="suite">
       <p class="role"><b>Mon rôle</b> Nettoyage des données et récupération des dates de publication. Application Streamlit : architecture, maquettes, recherche, espace lecteur et page « Les coulisses du projet ».</p>
       <div class="liens"><a class="btn plein" href="https://lireencreuse.streamlit.app/">Tester l'application</a><a class="btn vide" href="https://www.youtube.com/watch?v=HOBhuR8496o">Voir la vidéo</a><a class="btn vide" href="https://github.com/fatihatakbou/Lire_en_Creuse">Voir le code</a></div>
     </div>
