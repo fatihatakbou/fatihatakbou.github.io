@@ -13,6 +13,6 @@ Après 17 ans de banque, je me spécialise en analyse de données pour aider les
 
 ## À propos
 
-En formation Data Analyst à la Wild Code School (titre RNCP niveau 6, certification le 15 février 2027), je recherche un stage de 6 semaines à partir de mars 2027.
+Je suis en formation Data Analyst à la Wild Code School (titre RNCP niveau 6, certification le 15 février 2027), avec un stage prévu à partir de mars 2027. Je recherche un poste de data analyst à l'issue de ce stage (printemps 2027).
 
 Contact : [LinkedIn](https://www.linkedin.com/in/fatiha-takbou)
