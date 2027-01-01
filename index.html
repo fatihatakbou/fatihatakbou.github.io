@@ -148,13 +148,19 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
 </div></section>
 
 <style>
-.projets{background:var(--rose);padding-block:80px 0}
+.projets{background:var(--ink);color:#fff;padding-block:64px}
+.projets .kick{color:var(--peach)}
 .sommaire{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}
-.sommaire a{display:grid;gap:2px;align-content:start;background:#fff;border-radius:20px;padding:20px;text-decoration:none;transition:transform .15s}
+.sommaire a{position:relative;display:grid;gap:2px;align-content:start;background:#fff;color:var(--ink);border-radius:20px;padding:20px;text-decoration:none;transition:transform .15s}
 .sommaire a:hover{transform:translateY(-3px)}
 .sommaire svg{width:30px;height:30px;color:var(--coral);margin-bottom:8px}
+.sommaire i{position:absolute;right:16px;top:16px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--rose);color:var(--deep);font:800 17px/1 Raleway;font-feature-settings:"lnum"}
+.sommaire em{margin-top:10px;font-style:normal;font-weight:700;font-size:15px;color:var(--deep)}
+.sommaire a:focus-visible{outline-color:var(--peach)}
 .sommaire b{font-family:Raleway;font-size:18px;line-height:1.25}.sommaire span{color:var(--mute);font-size:15px}
 .projet{background:var(--rose);padding-block:72px}.projet.clair{background:var(--bg)}
+.repere{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:18px;color:var(--deep);font-weight:700;font-size:16px}
+.repere b{padding:9px 20px;border-radius:999px;background:var(--deep);color:#fff;font:800 19px/1.2 Raleway;font-feature-settings:"lnum"}
 .projet h2{font-size:clamp(28px,3.6vw,42px);text-wrap:balance}
 .projet .sous{color:var(--mute);font-size:19px;margin:12px 0 18px;max-width:42em}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px;padding:0;list-style:none}
@@ -198,18 +204,18 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
 @media(max-width:680px){.visionneuse .cadre img{max-width:none;max-height:none;width:820px}}
 </style>
 <section class="projets" id="projets"><div class="wrap">
-  <div class="kick">Projets</div><h2>Ce que j'ai construit avec les données</h2>
+  <div class="kick">Mes 4 projets en un coup d'œil</div><h2>Ce que j'ai construit avec les données</h2>
   <div class="sommaire">
-    <a href="#livres"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-2-1.6-4.700-2-8-2v13c3.300 0 6 .4 8 2 2-1.600 4.700-2 8-2V5c-3.300 0-6 .4-8 2zM12 7v13"/></svg><b>Que lire ensuite ?</b><span>Recommander des livres</span></a>
-    <a href="#retail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6.200a2 2 0 1 0 .01 0zM16 13.800a2 2 0 1 0 .01 0z"/></svg><b>Market Retail</b><span>Trouver où fuit le profit</span></a>
-    <a href="#toys"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6.500 16v-5M12 16V5M17.500 16V9"/></svg><b>Toys &amp; Models</b><span>Piloter une activité</span></a>
-    <a href="#simulateur"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16M7.500 15l3.500-4 3 2.500L19 7"/></svg><b>Simulateur patrimonial</b><span>En cours</span></a>
+    <a href="#livres"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-2-1.6-4.700-2-8-2v13c3.300 0 6 .4 8 2 2-1.600 4.700-2 8-2V5c-3.300 0-6 .4-8 2zM12 7v13"/></svg><i aria-hidden="true">1</i><b>Que lire ensuite ?</b><span>Recommander des livres</span><em>Voir le projet</em></a>
+    <a href="#retail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6.200a2 2 0 1 0 .01 0zM16 13.800a2 2 0 1 0 .01 0z"/></svg><i aria-hidden="true">2</i><b>Market Retail</b><span>Trouver où fuit le profit</span><em>Voir le projet</em></a>
+    <a href="#toys"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6.500 16v-5M12 16V5M17.500 16V9"/></svg><i aria-hidden="true">3</i><b>Toys &amp; Models</b><span>Piloter une activité</span><em>Voir le projet</em></a>
+    <a href="#simulateur"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16M7.500 15l3.500-4 3 2.500L19 7"/></svg><i aria-hidden="true">4</i><b>Simulateur patrimonial</b><span>En cours</span><em>Voir le projet</em></a>
   </div>
 </div></section>
 
-<section class="projet " id="livres"><div class="wrap">
+<section class="projet clair" id="livres"><div class="wrap">
   <header>
-    <div class="kick">Projet 1 sur 4 · Projet d'équipe (4 personnes), 7 semaines</div>
+    <div class="repere"><b>Projet 1 sur 4</b>Projet d'équipe (4 personnes), 7 semaines</div>
     <h2>Que lire ensuite ?</h2>
     <p class="sous">Un moteur de recommandation de livres pour des médiathèques rurales.</p>
     <ul class="tags"><li>Python</li><li>pandas</li><li>SQL</li><li>API</li><li>scikit-learn</li><li>Streamlit</li><li>Git</li></ul>
@@ -229,15 +235,15 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
         <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.500a2 2 0 1 0 .01 0zM18 15.500a2 2 0 1 0 .01 0zM8 6.500h7a3 3 0 0 1 0 5.500H9a3 3 0 0 0 0 5.500h7"/></svg><h3>La démarche</h3><p>L'équipe a nettoyé le catalogue, l'a enrichi avec les API BnF et Google Books, puis a construit un moteur qui rapproche les livres selon leur contenu.</p></div>
         <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7.500 12.500 3 3 6-6.500M12 3a9 9 0 1 0 .01 0z"/></svg><h3>Le résultat</h3><p>Une application en ligne, pensée pour un public senior : le lecteur donne un livre qu'il a aimé, l'outil lui en propose cinq autres en français.</p></div>
       </div>
-      <p class="role"><b>Mon rôle</b> Nettoyage des données et récupération des dates de publication. Application Streamlit : architecture, maquettes, recherche, espace lecteur et page « Les coulisses du projet ».</p>
+      <p class="role"><b>Mon rôle</b> Nettoyage des données et récupération des dates de publication. Application Streamlit : architecture, maquettes, recherche, espace lecteur et page « Les coulisses du projet ».</p>
       <div class="liens"><a class="btn plein" href="https://lireencreuse.streamlit.app/">Tester l'application</a><a class="btn vide" href="https://www.youtube.com/watch?v=HOBhuR8496o">Voir la vidéo</a><a class="btn vide" href="https://github.com/fatihatakbou/Lire_en_Creuse">Voir le code</a></div>
     </div>
   </div>
 </div></section>
 
-<section class="projet clair" id="retail"><div class="wrap">
+<section class="projet" id="retail"><div class="wrap">
   <header>
-    <div class="kick">Projet 2 sur 4 · Business case individuel</div>
+    <div class="repere"><b>Projet 2 sur 4</b>Business case individuel</div>
     <h2>Market Retail : où fuit le profit ?</h2>
     <p class="sous">Quatre ans de ventes dans 15 pays européens, analysés pour la direction commerciale.</p>
     <ul class="tags"><li>Python</li><li>Analyse de ventes</li><li>KPI</li><li>Data storytelling</li></ul>
@@ -271,9 +277,9 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
   </div>
 </div></section>
 
-<section class="projet " id="toys"><div class="wrap">
+<section class="projet clair" id="toys"><div class="wrap">
   <header>
-    <div class="kick">Projet 3 sur 4 · Projet d'équipe</div>
+    <div class="repere"><b>Projet 3 sur 4</b>Projet d'équipe</div>
     <h2>Toys &amp; Models : le tableau de bord de pilotage</h2>
     <p class="sous">Ventes, finance, logistique et RH réunies dans un même outil.</p>
     <ul class="tags"><li>SQL</li><li>Power BI</li><li>Agile</li></ul>
@@ -301,9 +307,9 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
   </div>
 </div></section>
 
-<section class="projet clair" id="simulateur"><div class="wrap">
+<section class="projet" id="simulateur"><div class="wrap">
   <header>
-    <div class="kick">Projet 4 sur 4 · En cours</div>
+    <div class="repere"><b>Projet 4 sur 4</b>En cours</div>
     <h2>Simulateur patrimonial</h2>
     <p class="sous">Mon expérience de la gestion de patrimoine, mise au service d'un outil data.</p>
     <ul class="tags"><li>BigQuery</li><li>Google Cloud</li><li>Machine learning</li><li>Streamlit</li></ul>
@@ -327,10 +333,10 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
 </div></section>
 
 <style>
-.competences{padding-block:88px;background:var(--rose)}
+.competences{padding-block:88px}
 .competences h2{margin-bottom:34px}
 .grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.grille div{background:#fff;border-radius:22px;padding:24px}
+.grille div{border:2px solid var(--line);background:#fff;border-radius:22px;padding:24px}
 .grille h3{font-size:20px;margin-bottom:12px;color:var(--deep)}
 .grille ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
 .grille li{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:15px}
@@ -346,12 +352,12 @@ svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-l
 </div></section>
 
 <style>
-.parcours{background:var(--bg);padding-block:88px}
+.parcours{background:var(--rose);padding-block:88px}
 .parcours h2{margin-bottom:34px}
 .ligne{position:relative;display:grid;gap:18px;padding-left:34px;max-width:820px}
 .ligne::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;border-radius:3px;background:linear-gradient(var(--coral),var(--peach))}
 .etape{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 22px}
-.etape::before{content:"";position:absolute;left:-32px;top:22px;width:17px;height:17px;border-radius:50%;background:var(--coral);border:4px solid var(--bg)}
+.etape::before{content:"";position:absolute;left:-32px;top:22px;width:17px;height:17px;border-radius:50%;background:var(--coral);border:4px solid var(--rose)}
 .etape small{color:var(--deep);font-weight:700;font-size:14px}
 .etape h3{font-size:20px;margin:2px 0 4px}.etape p{margin:0;color:var(--mute)}
 </style>
